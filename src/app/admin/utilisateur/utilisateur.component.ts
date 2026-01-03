@@ -8,7 +8,7 @@ import {
   UntypedFormGroup,
   Validators
 } from "@angular/forms";
-import {Utilisateur} from "@core/models/Utilisateur";
+import {Utilisateur} from "@core/models/Utilisateur.model";
 import {NgbModal} from "@ng-bootstrap/ng-bootstrap";
 import {ToastrService} from "ngx-toastr";
 import {GlobalService} from "@core/service/global.service";
@@ -70,7 +70,6 @@ export class UtilisateurComponent {
       phone: new UntypedFormControl(),
       role: new UntypedFormControl(),
       entite: new UntypedFormControl(),
-      etat: new UntypedFormControl()
     });
   }
 
@@ -98,6 +97,7 @@ export class UtilisateurComponent {
       next:(value: Utilisateur[]) =>{
         this.users = value;
         console.log("Users",this.users)
+
         this.filteredData = [...value];
         setTimeout(() =>{
           this.loadingIndicator = false;
@@ -137,7 +137,7 @@ export class UtilisateurComponent {
 
   onAddRowSave(form: UntypedFormGroup) {
     this.loadingIndicator = true;
-    // console.log("Form value", form.value);
+    console.log("Form value", form.value);
     // const payload = { ...form.value, role: Number(form.value.role),entite:{ id: form.value.entite } // <- transforme l'ID en objet}; // conversion string → number
   // console.log("Payload envoyé", form.value);
     this.glogalService.post('utilisateur', form.value).subscribe({
@@ -195,7 +195,6 @@ export class UtilisateurComponent {
 
   // edit record
   editRow(row: any, content: any) {
-    console.log("row data========",row);
     this.modalService.open(content, {
       ariaLabelledBy: 'modal-basic-title',
       size: 'lg',
@@ -210,7 +209,6 @@ export class UtilisateurComponent {
       phone: row.phone,
       role: row.role?.id,
       entite: row.entite?.id,
-      etat: row.etat
     });
     this.selectedRowData = row;
   }
@@ -219,7 +217,7 @@ export class UtilisateurComponent {
     if (form?.value?.id) {
       // Préparer l'objet mis à jour (ici l'exemple suppose que `form.value` contient les nouvelles données)
       const updatedUtilisateur = form.value;
-       console.log("Updated Utilisateur========", updatedUtilisateur);
+      // console.log("Updated Utilisateur========", updatedUtilisateur);
       this.glogalService.update("utilisateur", updatedUtilisateur.id, updatedUtilisateur).subscribe({
         next: () => {
           this.modalService.dismissAll(); // Fermer le modal
@@ -337,5 +335,4 @@ export interface selectUtilisateurInterface {
   phone: string;
   role: Role;
   entite: Entite;
-  etat: boolean;
 }

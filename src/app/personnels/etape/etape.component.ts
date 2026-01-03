@@ -25,7 +25,7 @@ import { C } from '@angular/cdk/scrolling-module.d-ud2XrbF8';
 import { Liste } from '@core/models/Liste';
 import { A } from '@angular/cdk/activedescendant-key-manager.d-Bjic5obv';
 import { Activity } from '@core/models/Activity';
-import { Utilisateur } from '@core/models/Utilisateur';
+import { Utilisateur } from '@core/models/Utilisateur.model';
 
 @Component({
   selector: 'app-etape',

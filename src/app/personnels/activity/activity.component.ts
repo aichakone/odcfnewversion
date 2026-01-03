@@ -25,7 +25,7 @@ import {AuthService} from "@core";
 import { timer } from 'rxjs';
 import { A } from '@angular/cdk/activedescendant-key-manager.d-Bjic5obv';
 import { ActivityValidation } from '@core/models/ActivityValidation';
-import { Utilisateur } from '@core/models/Utilisateur';
+import { Utilisateur } from '@core/models/Utilisateur.model';
 import { co, el } from '@fullcalendar/core/internal-common';
 
 

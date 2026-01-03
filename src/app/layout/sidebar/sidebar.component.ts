@@ -20,7 +20,7 @@ import { FeatherModule } from 'angular-feather';
 import { NgScrollbar } from 'ngx-scrollbar';
 import { AuthService } from '@core';
 import { SidebarService } from './sidebar.service';
-import { Utilisateur } from '@core/models/Utilisateur';
+import { Utilisateur } from '@core/models/Utilisateur.model';
 
 @Component({
   selector: 'app-sidebar',

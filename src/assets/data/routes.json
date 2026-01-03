@@ -10,7 +10,7 @@
       "badge": "",
       "badgeClass": "",
       "submenu": [],
-      "roles": ["SUPERADMIN"]
+      "roles": [ "PERSONNEL", "SUPERADMIN"]
     },
 
     {

@@ -12,7 +12,7 @@ import {Entite} from "@core/models/Entite";
 import {NgbModal} from "@ng-bootstrap/ng-bootstrap";
 import {ToastrService} from "ngx-toastr";
 import {GlobalService} from "@core/service/global.service";
-import {Utilisateur} from "@core/models/Utilisateur";
+import { Utilisateur } from '@core/models/Utilisateur.model';
 import {NgForOf, NgIf} from "@angular/common";
 import Swal from "sweetalert2";
 import {TypeActivite} from "@core/models/TypeActivite";

@@ -39,7 +39,7 @@
   }
 
   .card-header {
-    border-bottom-color: #f9f9f9;
+    border-bottom-color: #948e8e;
     line-height: 30px;
     -ms-grid-row-align: center;
     align-self: center;
@@ -219,7 +219,7 @@
         variable.color(primary),
         variable.color_lighten(primary, 10%)
       );
-      color: #fff;
+      color: #1b1a1a;
       overflow: hidden;
       height: auto;
       min-height: auto;
@@ -482,7 +482,7 @@
   &.bg-info .card-header,
   &.bg-dark .card-header,
   &.bg-warning .card-header {
-    color: #fff;
+    color: hsl(0, 0%, 100%);
     opacity: 0.9;
   }
 

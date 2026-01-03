@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import {Entite} from "@core/models/Entite";
-import {Utilisateur} from "@core/models/Utilisateur";
+import { Utilisateur } from '@core/models/Utilisateur.model';
 import {
   FormsModule,
   ReactiveFormsModule,

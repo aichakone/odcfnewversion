@@ -4,8 +4,11 @@ import {HttpClient, HttpErrorResponse} from '@angular/common/http';
 import {catchError, map} from "rxjs/operators";
 import { Router } from '@angular/router';
 import {jwtDecode} from "jwt-decode";
-import {Utilisateur} from "@core/models/Utilisateur";
 import { environment } from 'environments/environment';
+
+import { Utilisateur} from '@core/models/Utilisateur.model';
+
+
 
 @Injectable({
   providedIn: 'root',

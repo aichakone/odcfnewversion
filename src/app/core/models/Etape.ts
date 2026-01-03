@@ -1,7 +1,8 @@
 import {Participant} from "@core/models/Participant";
 import {Critere} from "@core/models/Critere";
 import { U } from "@fullcalendar/core/internal-common";
-import { Utilisateur } from "./Utilisateur";
+import { Utilisateur } from '@core/models/Utilisateur.model';
+
 import { Liste } from "./Liste";
 import { Activity } from "./Activity";
 

@@ -1,4 +1,5 @@
-import {Utilisateur} from "@core/models/Utilisateur";
+import { Utilisateur } from '@core/models/Utilisateur.model';
+
 
 export class Entite {
   id?: number;

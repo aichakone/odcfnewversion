@@ -2,7 +2,9 @@ import {Etape} from "@core/models/Etape";
 import {Entite} from "@core/models/Entite";
 import {Salle} from "@core/models/Salle";
 import { ActivityValidation } from "./ActivityValidation";
-import { Utilisateur } from "./Utilisateur";
+
+import { Utilisateur } from '@core/models/Utilisateur.model';
+
 
 export class Activity {
   id?: number;

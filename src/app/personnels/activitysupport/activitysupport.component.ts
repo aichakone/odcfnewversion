@@ -6,7 +6,7 @@ import { Activity } from '@core/models/Activity';
 import { ActivitySupports } from '@core/models/ActivitySupports';
 // import { ActivitySupportsOngletsInterface } from '@core/models/ActivitySupportsOngletsInterface';
 import { Salle } from '@core/models/Salle';
-import { Utilisateur } from '@core/models/Utilisateur';
+import { Utilisateur } from '@core/models/Utilisateur.model';
 import { GlobalService } from '@core/service/global.service';
 import { SupportactivityService } from '@core/service/supportactivity.service';
 import { NgbModal } from '@ng-bootstrap/ng-bootstrap';

@@ -3,7 +3,7 @@ import { UntypedFormBuilder, UntypedFormGroup, Validators, FormsModule,
   ReactiveFormsModule, } from '@angular/forms';
 import { AuthService } from '@core';
 import { ActivityValidation } from '@core/models/ActivityValidation';
-import { Utilisateur } from '@core/models/Utilisateur';
+import { Utilisateur } from '@core/models/Utilisateur.model';
 import { GlobalService } from '@core/service/global.service';
 import { NgbModal } from '@ng-bootstrap/ng-bootstrap';
 import { DatatableComponent, SelectionType, NgxDatatableModule } from '@swimlane/ngx-datatable';

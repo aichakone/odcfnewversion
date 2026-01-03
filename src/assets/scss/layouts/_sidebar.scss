@@ -27,7 +27,7 @@ $color-primary-light: #efb45f;
 
 .sidebar {
   @include mixin.transition(all 0.5s);
-  background: #ffffff;
+  background: #383737;
   width: 260px;
   overflow: hidden;
   display: inline-block;
@@ -325,7 +325,7 @@ $color-primary-light: #efb45f;
       }
 
       a {
-        color: #000000;
+        color: #ffffff;
         position: relative;
         font-size: 14px;
         display: block;
@@ -351,7 +351,7 @@ $color-primary-light: #efb45f;
           font-size: 14px;
           overflow: hidden;
           letter-spacing: 0.3px;
-          color: #484848;
+          color: #ffffff;
           font-weight: 600;
         }
       }
@@ -863,7 +863,7 @@ $color-primary-light: #efb45f;
       }
       &.active-top {
         .menu-top {
-          background-color: rgba(0, 0, 0, 0.4);
+          background-color: rgba(255, 253, 253, 0.4);
         }
       }
     }
@@ -886,14 +886,14 @@ $color-primary-light: #efb45f;
 }
 .sidebar-userpic-name {
   margin-top: 7px;
-  color: #000000;
+  color: #fffdfd;
   font-size: 16px;
   margin-bottom: 3px;
   font-weight: 600;
 }
 .profile-usertitle-job {
   font-weight: 400;
-  color: #0a0a0a;
+  color: #ffffff;
   font-size: 11px;
   line-height: 10px;
   letter-spacing: 0.5px;
@@ -905,7 +905,7 @@ $color-primary-light: #efb45f;
   }
 
   .profile-usertitle-job {
-    color: #e6e6e6;
+    color: #e0dfdf;
   }
 }
 
@@ -1104,7 +1104,7 @@ $color-primary-light: #efb45f;
   padding: 0px 20px 0px 44px;
   &:hover {
     text-decoration: none;
-    color: #fff;
+    color: #a5a2a2;
     background-color: transparent;
   }
   .fas {
@@ -1118,7 +1118,7 @@ $color-primary-light: #efb45f;
   height: 18px !important;
   width: 18px !important;
   text-align: center;
-  fill: rgba(75, 75, 90, 0.12) !important;
+  fill: rgba(233, 227, 227, 0.12) !important;
 }
 .hiddenradio {
   padding: 0px 20px 0px 0px;

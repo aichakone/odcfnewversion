@@ -1,5 +1,6 @@
 import {Entite} from "@core/models/Entite";
-import { Utilisateur } from "./Utilisateur";
+import { Utilisateur } from '@core/models/Utilisateur.model';
+
 
 export class TypeActivite{
   id?: number;
